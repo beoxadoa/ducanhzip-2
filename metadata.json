@@ -1,0 +1,6 @@
+{
+  "name": "VinaRAR",
+  "description": "Phần mềm nén và giải nén dữ liệu trực tiếp trên trình duyệt, hỗ trợ ZIP, RAR, TAR, GZIP với mã hóa AES-256 và kiểm tra toàn vẹn CRC32.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
